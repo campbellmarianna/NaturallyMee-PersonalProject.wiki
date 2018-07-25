@@ -31,6 +31,7 @@ For Week 3, 4 and 5:
 visualCalenderProducts View - allows user to drag the product they starred in a calendar for when they hope to use the product.
 
 ![Paper Prototype](https://user-images.githubusercontent.com/40531646/43226531-02f1a54e-9011-11e8-9911-81e810649e5e.jpg)
+![Paper Prototype Part 2](https://user-images.githubusercontent.com/40531646/43226793-acc7f1a4-9011-11e8-87ce-1ee859a10893.jpg)
 
 ## Controllers
 - MainViewController: displays logo, "Login" and "Sign up" buttons, and provides a short description of Naturally Mee
