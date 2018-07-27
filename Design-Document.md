@@ -6,7 +6,7 @@ Natural product enthusiast!! Naturally Mee caters to individuals who care about 
 Our app is for people who appreciate what they look like naturally and desire to find products that support them. 
 
 ## Experience
-When a user opens the app, they can either login or sign up. Once they have done that the user can be directed to products based on keywords such as hair loss prevention, vegan. The user can star the products they like. Under account, the user can view the products they starred, drag and drop them into a interactive calendar to plan out when they would possible like to use the product.
+When a user opens the app, they can either login or sign up. Once they have done that the user can be directed to products based on keywords such as hair loss prevention, vegan, etc. The user can star the products they like. Under account, the user can view the products they starred, drag and drop them into a interactive calendar to plan out when they would possible like to use the product.
 
 # Technical
 ## Models
