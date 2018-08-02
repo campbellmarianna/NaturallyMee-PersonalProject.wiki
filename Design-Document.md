@@ -36,11 +36,12 @@ visualCalenderProducts View - allows user to drag the product they starred in a 
 ## Controllers
 - MainViewController: displays logo, "Login" and "Sign up" buttons, and provides a short description of Naturally Mee
 
- - KeywordProductDisplayViewController-- displays 4 products with labels, and buttons that lead users to "ProductDetailViewController"
 
- - TargettedProductsDisplay -- displays 4 buttons with 1 keyword in each that leads to "ProductDetViewController" with a list of products (with an image and brief description) associated with the keyword.
+ - TargettedProductsDisplay -- displays 4 buttons with 1 keyword in each that leads to "ProductListViewController" with a list of products (with an image and brief description) associated with the keyword.
 
- - ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
+- ProductListViewController -- displays list of products associated with that category
+
+- ProductDetailViewController-- includes an image of a specific product with the name of the product, a brief description, the price, and a button that links you to a site where you can purchase that product. 
 ​
 ## Other
 - Firebase - Login, Sign up, Auth System
